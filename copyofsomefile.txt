@@ -1,0 +1,9 @@
+Copy:this is a test file
+Copy:it contains a few lines
+Copy:
+Copy:
+Copy:
+Copy:asdfsafsdasdf
+Copy:asdfsafsdasdfs
+Copy:asdfsafsdasdf
+Copy:<end of file>
